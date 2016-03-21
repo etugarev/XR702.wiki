@@ -1,6 +1,6 @@
 Welcome to the XR702 wiki!
 
-Work is in progress, I will add screen shoots here as I progress:
+Work is in progress, I will add some screen shoots here as I go =)
 
 Refactoring player animation..
 
