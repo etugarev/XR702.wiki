@@ -9,3 +9,7 @@ Refactoring player animation..
 Just switched build platform from MacOS to WebGL, compiling will take hours..
 
 ![](https://github.com/etugarev/XR702/blob/master/Wiki/webglbuild.jpeg)
+
+Preparing for a release :) 
+
+![](https://github.com/etugarev/XR702/blob/master/Wiki/build_31.png)
